@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name...">
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <!-- Weather Card -->
+        <div class="weather-card">
+
+            <!-- City -->
+            <h2 id="cityName">Search for a City</h2>
+
+            <!-- Date -->
+            <p id="date">--</p>
+
+            <!-- Weather Icon -->
+            <div class="weather-icon">
+                <img
+                    id="weatherIcon"
+                    src="https://openweathermap.org/img/wn/01d@2x.png"
+                    alt="Weather Icon">
+            </div>
+
+            <!-- Temperature -->
+            <h1 id="temperature">--°C</h1>
+
+            <!-- Description -->
+            <p id="description">Weather Description</p>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-droplet"></i>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-wind"></i>
+                    <h3>Wind</h3>
+                    <p id="wind">-- m/s</p>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h3>Pressure</h3>
+                    <p id="pressure">-- hPa</p>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-eye"></i>
+                    <h3>Visibility</h3>
+                    <p id="visibility">-- km</p>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-sun"></i>
+                    <h3>Sunrise</h3>
+                    <p id="sunrise">--</p>
+                </div>
+
+                <div class="detail-card">
+                    <i class="fa-solid fa-moon"></i>
+                    <h3>Sunset</h3>
+                    <p id="sunset">--</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Forecast -->
+        <div class="forecast">
+
+            <h2>5-Day Forecast</h2>
+
+            <div
+                class="forecast-container"
+                id="forecastContainer">
+
+                <!-- JavaScript will generate forecast cards here -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

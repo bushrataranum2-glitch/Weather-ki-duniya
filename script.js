@@ -1,5 +1,4 @@
-const apiKey = "1e6a57389c0687e134f26d2efd3294f2";
-
+const API_KEY = "your_actual_api_key";
 const cityInput = document.getElementById("cityInput");
 const searchBtn = document.getElementById("searchBtn");
 
